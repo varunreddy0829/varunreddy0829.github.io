@@ -1,5 +1,85 @@
 title: Varun
+name: Varun
 description: Robot Software Engineer • Boston, MA
-remote_theme: pages-themes/cayman@v0.2.0
+remote_theme: mmistakes/minimal-mistakes
 plugins:
   - jekyll-remote-theme
+  - jekyll-include-cache
+
+# Look & feel
+minimal_mistakes_skin: default     # try: air, contrast, dark, neon
+logo: /assets/avatar.png           # remove if you don't have this file
+
+# Build / site settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+timezone: America/New_York
+locale: en-US
+search: true
+
+author:
+  name: "Varun"
+  avatar: "/assets/avatar.png"     # remove if not present
+  bio: "Robotics software engineer focused on ROS 2 autonomy, PX4/MAVROS, and operator tools."
+  location: "Boston, MA"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/varunreddy0829"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://linkedin.com/in/YOURHANDLE"
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:patlolla.var@northeastern.edu"
+
+# Collections (for project pages in `_projects/`)
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path/
+
+# Default front matter for different content types
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: single
+      author_profile: true
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: single
+      author_profile: true
+      toc: true
+
+# Footer quick links (optional)
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/varunreddy0829"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://linkedin.com/in/YOURHANDLE"
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:patlolla.var@northeastern.edu"
+
+# Excludes (keeps build clean)
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
